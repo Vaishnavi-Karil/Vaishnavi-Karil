@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Vaishnavi Karil 👋
-### 🚀 Full-Stack MERN Developer | React.js & Next.js Specialist | Agentic AI Systems Builder
+### 🚀 Full-Stack MERN Developer | React.js & Next.js Specialist | Material UI
 **2.3 Years Production Software Experience | Incoming M.Sc. Student in Germany (2027) | Ex-NeoSOFT & Axonic Health | APS Verified (120 ECTS)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaishnavi%20Karil-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaishnavi-karil/)
@@ -15,9 +15,9 @@
 
 ## 🌟 Executive Summary & Engineering Philosophy
 
-Full-Stack MERN Developer & Agentic AI Systems Builder with **2.3 years of production software development experience**. I specialize in architecting scalable web platforms using **React 18+, Next.js 15/16 (App Router), TypeScript, Node.js, Express, MongoDB, and PostgreSQL**. 
+Full-Stack MERN Developer with **2.3 years of production software development experience**. I specialize in architecting scalable web platforms using **React 18+, Next.js (App Router), TypeScript, Material UI (MUI), Node.js, Express, MongoDB, and PostgreSQL**.
 
-My recent engineering work bridges enterprise full-stack systems with **Autonomous Agentic AI Architectures**, integrating Anthropic's **Model Context Protocol (MCP)**, **LangChain / LangGraph**, and **pgvector (PostgreSQL Vector Memory)** for semantic retrieval and autonomous tool execution.
+I am currently expanding into **Applied AI & Automation** alongside my upcoming **M.Sc. studies in Germany (2027)**, while focusing on clean full-stack engineering and open-source collaboration.
 
 - 🔭 **Enterprise Background:** Built mission-critical Healthcare & Analytics systems at **Axonic Health Pvt. Ltd.** and **NeoSOFT Technologies Pvt. Ltd.** (Patient Management System & Business Intelligence Dashboard).
 - ⚡ **Performance & Core Web Vitals:** Proven track record boosting frontend Lighthouse performance to **96+ scores** and engineering sub-second REST API latencies.
@@ -31,47 +31,20 @@ My recent engineering work bridges enterprise full-stack systems with **Autonomo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/">🌟 Live Enterprise Portfolio (VKSolutions)</a></h3>
-      <p align="center">
-        <a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-success" alt="Demo"></a>
-        <a href="https://github.com/Vaishnavi-Karil/VKSolutions"><img src="https://img.shields.io/badge/Source-GitHub-blue" alt="GitHub"></a>
-        <img src="https://img.shields.io/badge/React-18%2B%20Vite-646CFF" alt="React">
-      </p>
-      <p>High-performance corporate digital solutions portal engineered with React 18, Vite, Three.js particle canvas (QuantumCore), CSS Modules, and multi-stage Docker containerization.</p>
-      <ul>
-        <li>Sub-second HMR & 98+ Google Lighthouse Performance Score</li>
-        <li>Live on Vercel: <a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/">portfolio-fullstack-mern-and-reactj.vercel.app</a></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/tera">🧠 Tera — Autonomous Agentic AI & MCP Assistant</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Protocol-Model%20Context%20Protocol%20(MCP)-purple" alt="MCP">
-        <img src="https://img.shields.io/badge/Memory-PostgreSQL%20pgvector-blue" alt="pgvector">
-      </p>
-      <p>Autonomous AI companion featuring Anthropic's <strong>Model Context Protocol (MCP)</strong>, <strong>pgvector semantic episodic memory</strong>, autonomous function calling, and multi-tenant isolation with glassmorphic React UI.</p>
-      <ul>
-        <li>Autonomous agent tool execution & multi-calendar scheduling</li>
-        <li>PostgreSQL vector memory store for semantic conversation recall</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/ShopisyERP">🛒 Shopisy ERP — Enterprise E-Commerce Backend</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-green" alt="Express">
         <img src="https://img.shields.io/badge/Database-MongoDB%20Mongoose-brightgreen" alt="MongoDB">
         <img src="https://img.shields.io/badge/Auth-JWT%20RBAC-orange" alt="Security">
       </p>
-      <p>Production-grade modular monolithic ERP & retail platform featuring hierarchical category taxonomies, atomic cart operations, payment gateway hooks, and strict JWT RBAC middleware.</p>
+      <p>Production-grade modular monolithic ERP &amp; retail platform featuring hierarchical category taxonomies, atomic cart operations, payment gateway hooks, and strict JWT RBAC middleware.</p>
       <ul>
         <li>Sub-50ms query latencies via optimized Mongoose indexing</li>
-        <li>Centralized RFC 7807 error normalization & security headers</li>
+        <li>Centralized RFC 7807 error normalization &amp; security headers</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/blog_app">📰 NextBlog — Next.js 15 & TypeScript Publishing Platform</a></h3>
+      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/blog_app">📰 NextBlog — Next.js 15 &amp; Material UI Publishing Platform</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Framework-Next.js%2015%20App%20Router-black" alt="Next.js">
         <img src="https://img.shields.io/badge/UI-Material%20UI%20v7-007FFF" alt="MUI">
@@ -85,13 +58,36 @@ My recent engineering work bridges enterprise full-stack systems with **Autonomo
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/auth-app">🔐 AuthApp — Next.js 15 Full-Stack Authentication & Content Dashboard</a></h3>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/">🌟 Live Enterprise Portfolio (VKSolutions)</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Stack-Next.js%2015%20%7C%20TypeScript%20%7C%20Tailwind-blue" alt="Next.js">
+        <a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-success" alt="Demo"></a>
+        <a href="https://github.com/Vaishnavi-Karil/VKSolutions"><img src="https://img.shields.io/badge/Source-GitHub-blue" alt="GitHub"></a>
+        <img src="https://img.shields.io/badge/React-18%2B%20Vite-646CFF" alt="React">
+      </p>
+      <p>High-performance corporate digital solutions portal engineered with React 18, Vite, Three.js particle canvas (QuantumCore), CSS Modules, and multi-stage Docker containerization.</p>
+      <ul>
+        <li>Sub-second HMR &amp; 98+ Google Lighthouse Performance Score</li>
+        <li>Live on Vercel: <a href="https://portfolio-fullstack-mern-and-reactj.vercel.app/">portfolio-fullstack-mern-and-reactj.vercel.app</a></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/auth-app">🔐 AuthApp — Next.js Full-Stack Auth &amp; Blog Dashboard</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Stack-Next.js%20%7C%20TypeScript%20%7C%20React%2019-blue" alt="Next.js">
         <img src="https://img.shields.io/badge/Features-Multi--Role%20Auth%20%7C%20Post%20Management-brightgreen" alt="Auth">
       </p>
-      <p>Comprehensive enterprise dashboard featuring JWT cookie sessions, multi-role user authentication, dynamic visibility selectors, and post authoring workflows.</p>
+      <p>Full-stack dashboard featuring cookie-based JWT sessions, multi-role user authentication, dynamic visibility selectors, and post authoring workflows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/tara">⭐ Tara — Experimental AI Assistant (Work in Progress)</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-yellow" alt="WIP">
+        <img src="https://img.shields.io/badge/Stack-Node.js%20%7C%20React%20%7C%20pgvector-blue" alt="Stack">
+      </p>
+      <p>Experimental learning project exploring tool calling, vector memory (PostgreSQL <code>pgvector</code>), and LLM assistant workflows. Currently under active iteration and debugging.</p>
     </td>
   </tr>
 </table>
@@ -136,7 +132,7 @@ My recent engineering work bridges enterprise full-stack systems with **Autonomo
 | :--- | :--- |
 | **Frontend Engineering** | `React.js (v18+)`, `Next.js 15/16 (App Router)`, `TypeScript`, `JavaScript (ES6+)`, `Material UI (MUI v7/v9)`, `Redux Toolkit`, `Zustand`, `HTML5/CSS3`, `CSS Modules`, `Vite`, `Three.js` |
 | **Backend & Microservices** | `Node.js`, `Express.js`, `RESTful API Architecture`, `WebSockets`, `JWT & RBAC Security`, `Microservices & Microfrontends` |
-| **Agentic AI & LLMs** | `Autonomous Agents`, `Model Context Protocol (MCP)`, `LangChain`, `LangGraph`, `pgvector Semantic Memory`, `RAG Pipelines`, `Gemini API`, `Hugging Face`, `Function Calling` |
+| **Applied AI (Exploring)** | `LLM APIs (Gemini)`, `pgvector`, `Tool / Function Calling`, `Prompt Engineering` |
 | **Databases & ORM** | `PostgreSQL`, `MongoDB (Mongoose)`, `MySQL (mysql2)`, `Sequelize ORM`, `Redis Caching`, `Database Sharding & Query Optimization` |
 | **Testing & Quality** | `Jest`, `React Testing Library`, `Playwright`, `Postman`, `ESLint`, `SonarQube Principles` |
 | **Cloud & DevOps** | `AWS (Elastic Beanstalk, Amplify, EC2, S3)`, `Docker`, `CI/CD Pipelines`, `GitHub Actions`, `Nginx`, `Vercel` |
