@@ -21,7 +21,7 @@ I am currently expanding into **Applied AI & Automation** alongside my upcoming 
 
 - 🔭 **Enterprise Background:** Built mission-critical Healthcare & Analytics systems at **Axonic Health Pvt. Ltd.** and **NeoSOFT Technologies Pvt. Ltd.** (Patient Management System & Business Intelligence Dashboard).
 - ⚡ **Performance & Core Web Vitals:** Proven track record boosting frontend Lighthouse performance to **96+ scores** and engineering sub-second REST API latencies.
-- 🎓 **Academic & Germany 2027 Track:** M.Sc. Information Technology (DAVV SCSIT, 5.74 CGPA) & B.Sc. Computer Science (DAVV, 59.08%) — **APS Certified (No. 23201/26, 120 ECTS)**. Incoming **M.Sc. Student in Germany (Summer 2027)**, targeting **Werkstudent (Software / AI)** roles and **Women-in-Tech / Community Mentorship**.
+- 🎓 **Academic & Germany 2027 Track:** M.Sc. Information Technology (DAVV SCSIT) &amp; B.Sc. Computer Science (DAVV) — **APS Certified (No. 23201/26, 120 ECTS)**. Incoming **M.Sc. Student in Germany (Summer 2027)**, targeting **Werkstudent (Software / AI)** roles and **Women-in-Tech / Community Mentorship**.
 - 🛠️ **Availability:** Available for **Werkstudent (20h/week)** in Germany starting **March/April 2027**.
 
 ---
@@ -31,7 +31,7 @@ I am currently expanding into **Applied AI & Automation** alongside my upcoming 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/ShopisyERP">🛒 Shopisy ERP — Enterprise E-Commerce Backend</a></h3>
+      <h3 align="center"><a href="https://github.com/Vaishnavi-Karil/ShopisyERP">🛒 ShopEase — Enterprise E-Commerce &amp; ERP Backend</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-green" alt="Express">
         <img src="https://img.shields.io/badge/Database-MongoDB%20Mongoose-brightgreen" alt="MongoDB">
