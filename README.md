@@ -3,8 +3,8 @@
 <img src="https://raw.githubusercontent.com/Vaishnavi-Karil/Vaishnavi-Karil/master/assets/profile_photo.jpg" width="160" height="160" style="border-radius: 50%; border: 4px solid #0d9488; box-shadow: 0 4px 14px rgba(13,148,136,0.3);" alt="Vaishnavi Karil" />
 
 # Hi there, I'm Vaishnavi Karil 👋
-### 🚀 Senior Full Stack MERN Developer | React.js & Next.js Specialist | Agentic AI Systems Engineer
-**3+ Years Enterprise Production Experience | Ex-NeoSOFT & Axonic Health | Anabin H+ MSc IT (EU Blue Card Eligible) | Immediate Joiner**
+### 🚀 Full-Stack MERN Developer | React.js & Next.js Specialist | Agentic AI Systems Builder
+**2.3 Years Production Software Experience | Incoming M.Sc. Student in Germany (2027) | Ex-NeoSOFT & Axonic Health | APS Verified (120 ECTS)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaishnavi%20Karil-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaishnavi-karil/)
 [![Email](https://img.shields.io/badge/Email-vaishnavigkaril%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaishnavigkaril@gmail.com)
@@ -17,14 +17,14 @@
 
 ## 🌟 Executive Summary & Engineering Philosophy
 
-Experienced **Senior Full Stack MERN Developer & AI Systems Engineer** with over **3 years of enterprise software development experience**. I specialize in architecting high-scale web platforms using **React 18+, Next.js 15 (App Router), TypeScript, Node.js, Express, MongoDB, and PostgreSQL**. 
+Full-Stack MERN Developer & Agentic AI Systems Builder with **2.3 years of production software development experience**. I specialize in architecting scalable web platforms using **React 18+, Next.js 15/16 (App Router), TypeScript, Node.js, Express, MongoDB, and PostgreSQL**. 
 
 My recent engineering work bridges enterprise full-stack systems with **Autonomous Agentic AI Architectures**, integrating Anthropic's **Model Context Protocol (MCP)**, **LangChain / LangGraph**, and **pgvector (PostgreSQL Vector Memory)** for semantic retrieval and autonomous tool execution.
 
 - 🔭 **Enterprise Background:** Built mission-critical Healthcare & Analytics systems at **Axonic Health Pvt. Ltd.** and **NeoSOFT Technologies Pvt. Ltd.** (Patient Management System & Business Intelligence Dashboard).
 - ⚡ **Performance & Core Web Vitals:** Proven track record boosting frontend Lighthouse performance to **96+ scores** and engineering sub-second REST API latencies.
-- 🇪🇺 **Work Authorization (Germany/Europe):** Master of Science in IT is recognized with **H+ status** under the German **Anabin** database (Eligible for expedited **EU Blue Card** processing with zero quota bottlenecks).
-- 🇮🇳 **India Availability:** Available as an **Immediate Joiner** (0 days notice period).
+- 🎓 **Academic & Germany 2027 Track:** M.Sc. Information Technology (DAVV SCSIT, 5.74 CGPA) & B.Sc. Computer Science (DAVV, 59.08%) — **APS Certified (No. 23201/26, 120 ECTS)**. Incoming **M.Sc. Student in Germany (Summer 2027)**, targeting **Werkstudent (Software / AI)** roles and **Women-in-Tech / Community Mentorship**.
+- 🛠️ **Availability:** Available for **Werkstudent (20h/week)** in Germany starting **March/April 2027**.
 
 ---
 
@@ -165,6 +165,6 @@ My recent engineering work bridges enterprise full-stack systems with **Autonomo
 - 📧 **Email:** [vaishnavigkaril@gmail.com](mailto:vaishnavigkaril@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/vaishnavi-karil/](https://www.linkedin.com/in/vaishnavi-karil/)
 - 📱 **WhatsApp / Phone:** +91-9111706639
-- 📍 **Location:** Pune, India (Immediate Joiner) / Open to Germany Relocation (EU Blue Card Eligible)
+- 📍 **Location:** Indore, India &rarr; Relocating to Germany (March/April 2027)
 
 </div>
