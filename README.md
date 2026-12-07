@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vaishnavi-Karil/Vaishnavi-Karil/master/assets/profile_photo.jpg" width="160" height="160" style="border-radius: 50%; border: 4px solid #0d9488; box-shadow: 0 4px 14px rgba(13,148,136,0.3);" alt="Vaishnavi Karil" />
-
 # Hi there, I'm Vaishnavi Karil 👋
 ### 🚀 Full-Stack MERN Developer | React.js & Next.js Specialist | Agentic AI Systems Builder
 **2.3 Years Production Software Experience | Incoming M.Sc. Student in Germany (2027) | Ex-NeoSOFT & Axonic Health | APS Verified (120 ECTS)**
@@ -136,7 +134,7 @@ My recent engineering work bridges enterprise full-stack systems with **Autonomo
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Frontend Engineering** | `React.js (v18+)`, `Next.js 15 (App Router)`, `TypeScript`, `JavaScript (ES6+)`, `Redux Toolkit`, `Zustand`, `Tailwind CSS`, `Material UI (MUI v7/v9)`, `HTML5/CSS3`, `Vite`, `Three.js` |
+| **Frontend Engineering** | `React.js (v18+)`, `Next.js 15/16 (App Router)`, `TypeScript`, `JavaScript (ES6+)`, `Material UI (MUI v7/v9)`, `Redux Toolkit`, `Zustand`, `HTML5/CSS3`, `CSS Modules`, `Vite`, `Three.js` |
 | **Backend & Microservices** | `Node.js`, `Express.js`, `RESTful API Architecture`, `WebSockets`, `JWT & RBAC Security`, `Microservices & Microfrontends` |
 | **Agentic AI & LLMs** | `Autonomous Agents`, `Model Context Protocol (MCP)`, `LangChain`, `LangGraph`, `pgvector Semantic Memory`, `RAG Pipelines`, `Gemini API`, `Hugging Face`, `Function Calling` |
 | **Databases & ORM** | `PostgreSQL`, `MongoDB (Mongoose)`, `MySQL (mysql2)`, `Sequelize ORM`, `Redis Caching`, `Database Sharding & Query Optimization` |
